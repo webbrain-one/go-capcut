@@ -1,3 +1,5 @@
+
+
 # GoCapcut
 
 [![Go Version](https://img.shields.io/badge/Go-1.21+-blue.svg)](https://golang.org/)
@@ -21,6 +23,7 @@
 
 ```bash
 go get -u github.com/zhangshican/go-capcut
+go mod tidy
 ```
 
 
